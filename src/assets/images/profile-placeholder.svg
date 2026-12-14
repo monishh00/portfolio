@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 560" fill="none">
+  <defs>
+    <linearGradient id="pBg" x1="0" y1="0" x2="480" y2="560" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#181329"/>
+      <stop offset="100%" stop-color="#0B0914"/>
+    </linearGradient>
+    <radialGradient id="pGlow" cx="50%" cy="40%" r="50%">
+      <stop offset="0%" stop-color="#9B5CFF" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#08070D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="480" height="560" rx="28" fill="url(#pBg)"/>
+  <circle cx="240" cy="220" r="190" fill="url(#pGlow)"/>
+  <circle cx="240" cy="200" r="68" fill="rgba(155,92,255,0.18)" stroke="#C084FC" stroke-opacity="0.5" stroke-width="1.5"/>
+  <path d="M126 430C126 358 177 310 240 310C303 310 354 358 354 430" fill="rgba(155,92,255,0.14)" stroke="#9B5CFF" stroke-opacity="0.45" stroke-width="1.5"/>
+</svg>
